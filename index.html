@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindForge — Перезагрузи мышление, карьеру и жизнь</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;800&family=Inter:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+</head>
+<body class="dark-theme">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <h2>Загружаем твою трансформацию...</h2>
+            <p>«Ты способен на большее. Пора это доказать.»</p>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>MindForge</h1>
+                    
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#about">Обо мне</a></li>
+                        <li><a href="#programs">Программы</a></li>
+                        <li><a href="#results">Результаты</a></li>
+                        <li><a href="#process">Процесс</a></li>
+                        <li><a href="#calculator">Калькулятор</a></li>
+                        <li><a href="#reviews">Отзывы</a></li>
+                        <li><a href="#audit">Аудит</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </nav>
+                <div class="theme-toggle">
+                    <button id="theme-toggle-btn">🌙</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section">
+        <div class="hero-bg"></div>
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="2026-02-26 22-50-09.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="huge-title">Ты способен на большее. Пора это доказать.</h2>
+                <p class="subtitle">Персональный коучинг по продуктивности, карьере и личному бренду • Результат за 3–6 месяцев</p>
+                <div class="cta-buttons">
+                    <a href="#audit" class="cta-btn primary pulse">Начать трансформацию</a>
+                    <a href="#audit" class="cta-btn secondary">Бесплатный аудит продуктивности</a>
+                </div>
+                <div class="social-proof">
+                    <span class="proof-item">400+ клиентов</span>
+                    <span class="proof-item">4.9 ★</span>
+                    <span class="proof-item">7-значные доходы клиентов</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>Обо мне</h2>
+            <div class="about-content">
+                <img src="322fa160461c76743ca50cff3351a7a9.png" alt="Максим Орлов" class="coach-photo">
+                <div class="about-text">
+                    <p>Меня зовут Максим Орлов — сертифицированный коуч ICF/PCC с 8+ лет опыта. Я помог 400+ людям выйти на новый уровень дохода, продуктивности и уверенности.</p>
+                    <ul class="achievements">
+                        <li><span class="number" data-target="400">0</span>+ клиентов трансформированы</li>
+                        <li><span class="number" data-target="8">0</span>+ лет опыта</li>
+                        <li>ICF/PCC сертификация</li>
+                        <li>Средний рост дохода клиентов: <span class="number" data-target="3">0</span>x</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="values-grid">
+                <div class="value-card glass">
+                    <img src="workflow-svgrepo-com.svg" alt="Система" class="value-icon">
+                    <h3>Системный подход</h3>
+                    <p>От хаоса к четкой стратегии.</p>
+                </div>
+                <div class="value-card glass">
+                    <img src="flow-tree-svgrepo-com.svg" alt="Поток" class="value-icon">
+                    <h3>Поток и энергия</h3>
+                    <p>Из выгорания в полную силу.</p>
+                </div>
+                <div class="value-card glass">
+                    <img src="compass-drafting-svgrepo-com.svg" alt="Смысл" class="value-icon">
+                    <h3>Смысл в работе</h3>
+                    <p>От рутины к призванию.</p>
+                </div>
+                <div class="value-card glass">
+                    <img src="video-person-star-svgrepo-com.svg" alt="Бренд" class="value-icon">
+                    <h3>Личный бренд</h3>
+                    <p>Стань экспертом в своей нише.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="section">
+        <div class="container">
+            <h2>Программы</h2>
+            <div class="programs-grid">
+                <div class="program-card glass">
+                    <h3>Базовый</h3>
+                    <p class="price">5 000 ₽/мес</p>
+                    <ul>
+                        <li>Самостоятельный курс</li>
+                        <li>Видеоуроки</li>
+                        <li>Шаблоны</li>
+                    </ul>
+                    <a href="#audit" class="cta-btn primary">Выбрать</a>
+                </div>
+                <div class="program-card glass highlight">
+                    <h3>Премиум</h3>
+                    <p class="price">20 000 ₽/мес</p>
+                    <ul>
+                        <li>1-на-1 сессии</li>
+                        <li>Персональный план</li>
+                        <li>Поддержка 3 мес</li>
+                    </ul>
+                    <a href="#audit" class="cta-btn primary">Выбрать</a>
+                </div>
+                <div class="program-card glass">
+                    <h3>VIP</h3>
+                    <p class="price">50 000 ₽/мес</p>
+                    <ul>
+                        <li>Интенсив + поддержка 6 мес</li>
+                        <li>Еженедельные звонки</li>
+                        <li>Доступ к комьюнити</li>
+                    </ul>
+                    <a href="#audit" class="cta-btn primary">Выбрать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="section">
+        <div class="container">
+            <h2>Результаты клиентов</h2>
+            <div class="results-timeline">
+                <div class="result-card glass golden">
+                    <img src="i.png" alt="Клиент 1" class="client-photo">
+                    <p>До: 100k/мес, выгорание. После: 300k/мес, запустил бренд.</p>
+                </div>
+                <div class="result-card glass golden">
+                    <img src="2.png" alt="Клиент 2" class="client-photo">
+                    <p>До: Токсичная работа. После: Свой бизнес, ×2 доход.</p>
+                </div>
+                <div class="result-card glass golden">
+                    <img src="3.png" alt="Клиент 3" class="client-photo">
+                    <p>До: Прокрастинация. После: +50% продуктивности, новый уровень уверенности.</p>
+                </div>
+                <div class="result-card glass golden">
+                    <img src="4.png" alt="Клиент 4" class="client-photo">
+                    <p>До: Хаос в карьере. После: Система, рост дохода ×3.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section">
+        <div class="container">
+            <h2>Как мы работаем</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <p>Аудит текущего состояния</p>
+                </div>
+                <div class="connector"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <p>Постановка целей</p>
+                </div>
+                <div class="connector"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <p>Персональный план</p>
+                </div>
+                <div class="connector"></div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <p>Сессии и корректировки</p>
+                </div>
+                <div class="connector"></div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <p>Результаты и поддержка</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+<section id="calculator" class="section">
+    <div class="container">
+        <h2>Сколько ты теряешь в месяц?</h2>
+        <div class="calc-wrapper glass">
+            <form id="loss-calculator">
+                <div class="form-group">
+                    <label for="procrast-hours">Часы в день на прокрастинацию</label>
+                    <input type="number" id="procrast-hours" min="0" max="24" value="2" required>
+                </div>
+                <div class="form-group">
+                    <label for="hourly-income">Средний доход в час (₽)</label>
+                    <input type="number" id="hourly-income" min="0" value="500" required>
+                </div>
+                <div class="form-group">
+                    <label for="energy-level">Уровень энергии (1–10)</label>
+                    <input type="number" id="energy-level" min="1" max="10" value="5" required>
+                </div>
+                <button type="submit" class="cta-btn primary full-width">Рассчитать потери</button>
+            </form>
+
+            <div id="calc-result" class="calc-result glass">
+                <p class="placeholder-text">Заполни поля и нажми «Рассчитать потери»</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section">
+        <div class="container">
+            <h2>Отзывы</h2>
+            <div class="reviews-grid">
+                <div class="review-card glass">
+                    <img src="5.png" alt="Отзыв 1" class="review-photo">
+                    <h4>Алексей</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"Максим изменил мою жизнь! Доход вырос в 3 раза."</p>
+                    <span class="date">Февраль 2026</span>
+                </div>
+                <div class="review-card glass">
+                    <img src="6.png" alt="Отзыв 2" class="review-photo">
+                    <h4>Мария</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"Из выгорания в поток. Рекомендую!"</p>
+                    <span class="date">Январь 2026</span>
+                </div>
+                <div class="review-card glass">
+                    <img src="7.png" alt="Отзыв 3" class="review-photo">
+                    <h4>Дмитрий</h4>
+                    <p class="stars">★★★★☆</p>
+                    <p>"Крутой коучинг, результаты за 3 месяца."</p>
+                    <span class="date">Декабрь 2025</span>
+                </div>
+                <div class="review-card glass">
+                    <img src="8.png" alt="Отзыв 4" class="review-photo">
+                    <h4>Елена</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"Запустила личный бренд благодаря Максиму."</p>
+                    <span class="date">Ноябрь 2025</span>
+                </div>
+                <div class="review-card glass">
+                    <img src="9.png" alt="Отзыв 5" class="review-photo">
+                    <h4>Сергей</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"От хаоса к системе. Спасибо!"</p>
+                    <span class="date">Октябрь 2025</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audit Form Section -->
+<section id="audit" class="section">
+    <div class="container">
+        <h2>Бесплатный аудит продуктивности</h2>
+        <div class="audit-wrapper glass">
+            <form id="audit-form">
+                <div class="form-group">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" placeholder="Как тебя зовут?" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact">Telegram / WhatsApp</label>
+                    <input type="text" id="contact" placeholder="@username или +7..." required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="твой@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="pain">Главная боль / цель</label>
+                    <textarea id="pain" placeholder="Расскажи, что тебя сейчас больше всего бесит или куда хочешь прийти" required rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="current-level">Текущий уровень (1–10)</label>
+                    <input type="number" id="current-level" min="1" max="10" placeholder="Оцени себя честно" required>
+                </div>
+                <button type="submit" class="cta-btn primary full-width">Получить аудит</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+    <!-- FAQ Section -->
+<section id="faq" class="section">
+    <div class="container">
+        <h2>Часто задаваемые вопросы</h2>
+        <div class="faq-accordion">
+            <div class="faq-item glass">
+                <button class="faq-question">
+                    <span>Сколько длится программа?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>От 3 до 6 месяцев в зависимости от выбранного тарифа и твоей текущей ситуации. Большинство клиентов видят первые значимые результаты уже через 6–8 недель.</p>
+                </div>
+            </div>
+            <div class="faq-item glass">
+                <button class="faq-question">
+                    <span>Есть ли гарантии результата?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Да. Если через 60 дней ты не увидишь ощутимого прогресса (по заранее оговорённым KPI), верну 100% денег за оставшийся период.</p>
+                </div>
+            </div>
+            <div class="faq-item glass">
+                <button class="faq-question">
+                    <span>Что будет, если не получится?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Мы вместе корректируем стратегию до тех пор, пока результат не будет достигнут. Полная ответственность за качество работы лежит на мне.</p>
+                </div>
+            </div>
+            <div class="faq-item glass">
+                <button class="faq-question">
+                    <span>Подходит ли для новичков?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Да, программа работает с любым стартовым уровнем — от полного хаоса и выгорания до уже неплохих результатов, которые хочется масштабировать.</p>
+                </div>
+            </div>
+            <div class="faq-item glass">
+                <button class="faq-question">
+                    <span>Как проходят сессии?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Онлайн через Zoom. Длительность 60–90 минут. Записи сессий доступны в личном кабинете.</p>
+                </div>
+            </div>
+            <div class="faq-item glass">
+                <button class="faq-question">
+                    <span>Можно ли оплатить в рассрочку?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Да, возможна рассрочка на 2–6 платежей. Обсуждаем индивидуально после аудита.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://t.me/mindforge">Telegram</a>
+                <a href="https://instagram.com/mindforge">Instagram</a>
+                <a href="https://youtube.com/mindforge">YouTube</a>
+            </div>
+            <p>Контакты: info@mindforge.ru</p>
+            <p>© 2026 MindForge. Создано для тех, кто готов расти.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
